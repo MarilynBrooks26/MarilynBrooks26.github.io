@@ -82,7 +82,7 @@ drawCircle();
         //   game.checkCirclePosition(circles[3]);
         //   game.checkCirclePosition(circles[4]);
             // TODO 8 / TODO 9 : Iterate over the array
-         for (i = 0; i < circles.length; i++) {
+         for (i = 0; i < circles.length-1; i++) {// i changed the stop statement to -1
            physikz.updatePosition(circles[i]);
            game.checkCirclePosition(circles[i]);
          }  
