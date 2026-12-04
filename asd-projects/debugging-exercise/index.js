@@ -137,7 +137,7 @@ function moveGhost(ghost) {
 function bounceGhost(ghost) {
   // this bounces off the left wall
   if (ghost.x < 0){
-    ghost.x = ghost.speedX;
+    ghost.x += ghost.speedX;
     ghost.speedX *= -1;
   }
   // this bounces off the right wall
