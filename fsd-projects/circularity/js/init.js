@@ -101,8 +101,9 @@ drawCircle();
                 circle.x = 0;
             }
             
-            // TODO 6 : YOUR CODE STARTS HERE //////////////////////
-         if (circle.x < 0) {
+            // TODO 6 : YOUR CODE STARTS HERE /////////////////////
+         
+            if (circle.x < 0) {
            circle.x = canvas.width;
         
          }
